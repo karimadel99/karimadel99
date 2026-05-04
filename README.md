@@ -1,35 +1,180 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Karim Adel
-==================================================================================================================================
+<h1 align="center">
+  Hi there
+  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="32" />
+  I'm <a href="https://github.com/karimadel99">Karim Adel</a>
+</h1>
 
-Front-end Web Developer
------------------------
+<h3 align="center">Software Engineering Tech Lead · Building MedTech & AI products from Cairo 🇪🇬</h3>
 
-I've been passionate about coding for several years, diving deep into front-end development and creating dynamic web applications. My journey began with HTML and CSS, evolving into a strong focus on React.js and Tailwind CSS. I love building intuitive and responsive user interfaces that enhance user experience. Currently, I’m exploring advanced JavaScript frameworks to broaden my skill set.
-
-* 🌍  I'm based in Cairo
-* ✉️  You can contact me at [karim.adel9922@gmail.com](mailto:karim.adel9922@gmail.com)
-* 🤝  I'm open to collaborating on Interesting front-end projects or web apps that push the boundaries of UI/UX design.
-
-### Skills
-
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a><a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a>
+<p align="center">
+  <a href="https://github.com/karimadel99">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=0891B2&center=true&vCenter=true&width=600&lines=Tech+Lead+%E2%80%A2+Full-stack+Engineer;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+TypeScript;Mentor+%E2%80%A2+Builder+%E2%80%A2+Lifelong+Learner;Currently+exploring+Agentic+AI" alt="Typing SVG" />
+  </a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=karimadel99&label=Profile%20views&color=0891b2&style=flat" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/karimadel99?label=Followers&style=social" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/karimadel99?label=Stars&style=social" alt="GitHub stars" />
+</p>
 
-### Socials
+---
 
-<p align="left"> <a href="https://www.github.com/karimadel99" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/karim-adel-961506222" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+### 👨‍💻 &nbsp;About Me
 
-### Badges
+- 🚀 &nbsp;Software Engineering **Tech Lead** in the MedTech space — leading **6+ workstreams** across mobile, backend, and web.
+- 💡 &nbsp;Building **[ResuForge](https://resu-forge.vercel.app/)** — an AI-powered, ATS-optimized resume builder (Next.js 16 · Groq · 238+ tests).
+- 🤖 &nbsp;Heading deeper into **Agentic AI** — Associate AI Engineer track on DataCamp.
+- 🧑‍🏫 &nbsp;Taught **250+ students** at Mind Builders Academy — Python, JavaScript, and web fundamentals.
+- 🎓 &nbsp;B.Sc. **Computer Science & AI**, Helwan University (2025).
+- 🌍 &nbsp;Based in **Cairo, Egypt** · 🗣️ &nbsp;Bilingual — Arabic & English.
+- 🤝 &nbsp;Open to collaborating on **AI products**, **MedTech**, or **developer tooling**.
+- ✉️ &nbsp;Reach me at **[karim.adel9922@gmail.com](mailto:karim.adel9922@gmail.com)**.
+- ⚡ &nbsp;Fun fact: I built a multi-agent code-review system that runs an orchestrator + 6 specialist agents in parallel.
 
-<b>My GitHub Stats</b>
+---
 
-<a href="http://www.github.com/karimadel99"><img src="https://github-readme-stats.vercel.app/api?username=karimadel99&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="karimadel99's GitHub stats" /></a>
+### 🛠️ &nbsp;Tech Stack
 
-<a href="https://github.com/karimadel99" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karimadel99&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+**Core**
 
-<b>Top Repositories</b>
+<p>
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" />&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="Next.js" />&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" />&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" />&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" />&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="jQuery" />
+</p>
 
-<div width="100%" align="center"><a href="https://github.com/karimadel99/E-Market " align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=karimadel99&repo=E-Market &title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/karimadel99/TheMealSite " align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=karimadel99&repo=TheMealSite &title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+**Styling & UI**
+
+<p>
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="Tailwind CSS" />&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" />&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" width="36" height="36" alt="Framer Motion" />&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" />&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" />
+</p>
+
+**Tooling**
+
+<p>
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="36" height="36" alt="Postman" />&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/github-colored.svg" width="36" height="36" alt="GitHub" />
+</p>
+
+---
+
+### 🔭 &nbsp;Currently Working On
+
+```ts
+const karim = {
+  role:        "Software Engineering Tech Lead",
+  focus:       ["MedTech platforms", "Agentic AI", "Developer tooling"],
+  stack:       ["React", "Next.js", "TypeScript", "Redux", "Tailwind", "Framer Motion"],
+  shipping:    "ResuForge — AI resume builder (https://resu-forge.vercel.app/)",
+  learning:    "Associate AI Engineer for Developers (DataCamp)",
+  mentoring:   "Junior engineers + 250+ past students",
+  philosophy:  "Build small, ship fast, mentor others — repeat.",
+};
+```
+
+---
+
+### 📊 &nbsp;GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/karimadel99">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=karimadel99&show_icons=true&count_private=true&hide_border=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="Karim's GitHub stats" />
+  </a>
+  <a href="https://github.com/karimadel99">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karimadel99&layout=compact&langs_count=8&hide_border=true&title_color=0891b2&text_color=ffffff&bg_color=1c1917" alt="Top Languages" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/karimadel99">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=karimadel99&hide_border=true&background=1c1917&stroke=0891b2&ring=0891b2&fire=0891b2&currStreakLabel=0891b2&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff" alt="GitHub Streak" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/karimadel99">
+    <img src="https://github-profile-trophy.vercel.app/?username=karimadel99&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Trophies" />
+  </a>
+</p>
+
+---
+
+### 🚀 &nbsp;Featured Projects
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h3>🤖 ResuForge</h3>
+      <p><i>AI-powered, ATS-optimized resume builder</i></p>
+      <p>React · Groq AI · Tailwind · Vite</p>
+      <a href="https://resu-forge.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+    </td>
+    <td align="center" width="33%">
+      <h3>💼 Job Connect</h3>
+      <p><i>Job board for seekers and employers</i></p>
+      <p>React · Redux · Tailwind · REST API</p>
+      <a href="https://job-connect-pink.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      <a href="https://github.com/karimadel99/Job-Connect"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+    <td align="center" width="33%">
+      <h3>🛒 E-Market</h3>
+      <p><i>E-commerce storefront with cart & checkout</i></p>
+      <p>React · Bootstrap · Context API</p>
+      <a href="https://e-market-blue.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      <a href="https://github.com/karimadel99/e-market"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/karimadel99/Job-Connect">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=karimadel99&repo=Job-Connect&hide_border=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="Job Connect" />
+  </a>
+  <a href="https://github.com/karimadel99/e-market">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=karimadel99&repo=e-market&hide_border=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="E-Market" />
+  </a>
+</p>
+
+> See the full set — Cloudy App, Games Website, The Meal Site, Store CRUD, Random Quotes — on my **[portfolio →](https://portfolio-karimadels-projects.vercel.app)**
+
+---
+
+### 🌐 &nbsp;Let's Connect
+
+<p align="center">
+  <a href="https://github.com/karimadel99" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/karim-adel-961506222" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://portfolio-karimadels-projects.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:karim.adel9922@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://wa.me/01010298062" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Build small, ship fast, mentor others — repeat."</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0891b2&height=80&section=footer" alt="footer" />
+</p>
