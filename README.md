@@ -116,8 +116,16 @@ const karim = {
     <td align="center" width="33%">
       <h3>🤖 ResuForge</h3>
       <p><i>AI-powered, ATS-optimized resume builder</i></p>
-      <p>React · Groq AI · Tailwind · Vite</p>
+      <p>Next.js · Groq AI · Tailwind</p>
       <a href="https://resu-forge.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      <a href="https://www.linkedin.com/posts/karim-adel-961506222_resuforge-buildinpublic-playwright-activity-7528472361298432000-wC56"><img src="https://img.shields.io/badge/Build%20story-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Build story on LinkedIn" /></a>
+      <p>
+        <a href="https://resu-forge.vercel.app/ats-score">Free ATS score check</a><br/>
+        Guides:
+        <a href="https://resu-forge.vercel.app/guides/what-is-ats">What is ATS?</a> ·
+        <a href="https://resu-forge.vercel.app/guides/arabic-cv-ats">Arabic CVs &amp; ATS</a> ·
+        <a href="https://resu-forge.vercel.app/guides/fresh-graduate-cv">Fresh graduate CV</a>
+      </p>
     </td>
     <td align="center" width="33%">
       <h3>💼 Job Connect</h3>
@@ -157,6 +165,9 @@ const karim = {
   </a>
   <a href="https://www.linkedin.com/in/karim-adel-961506222" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://contra.com/karim_adel_dlbrna7h/work" target="_blank">
+    <img src="https://img.shields.io/badge/Contra-1A1A1A?style=for-the-badge&logoColor=white" alt="Contra" />
   </a>
   <a href="https://portfolio-karimadels-projects.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
