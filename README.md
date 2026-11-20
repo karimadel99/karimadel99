@@ -153,7 +153,7 @@ const karim = {
   </a>
 </p>
 
-> See the full set — Cloudy App, Games Website, The Meal Site, Store CRUD, Random Quotes — on my **[portfolio →](https://portfolio-karimadels-projects.vercel.app)**
+> See the rest of my work — a supply-chain optimization dashboard, Cloudy App, Games Website — plus my CV and ATS guides on my **[portfolio →](https://karimadel.vercel.app/projects)**
 
 ---
 
@@ -169,7 +169,7 @@ const karim = {
   <a href="https://contra.com/karim_adel_dlbrna7h/work" target="_blank">
     <img src="https://img.shields.io/badge/Contra-1A1A1A?style=for-the-badge&logoColor=white" alt="Contra" />
   </a>
-  <a href="https://portfolio-karimadels-projects.vercel.app" target="_blank">
+  <a href="https://karimadel.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:karim.adel9922@gmail.com">
