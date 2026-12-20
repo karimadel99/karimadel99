@@ -7,6 +7,13 @@
 <h3 align="center">Software Engineering Tech Lead · Building MedTech & AI products from Cairo 🇪🇬</h3>
 
 <p align="center">
+  📍 Cairo, Egypt &nbsp;·&nbsp;
+  🌐 <a href="https://karimadel.vercel.app">karimadel.vercel.app</a> &nbsp;·&nbsp;
+  💼 <a href="https://www.linkedin.com/in/karim-adel-961506222">LinkedIn</a> &nbsp;·&nbsp;
+  ✉️ <a href="mailto:karim.adel9922@gmail.com">karim.adel9922@gmail.com</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/karimadel99">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=0891B2&center=true&vCenter=true&width=600&lines=Tech+Lead+%E2%80%A2+Full-stack+Engineer;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+TypeScript;Mentor+%E2%80%A2+Builder+%E2%80%A2+Lifelong+Learner;Shipping+AI+products+and+agent+tooling" alt="Typing SVG" />
   </a>
@@ -180,12 +187,32 @@ const karim = {
   </tr>
 </table>
 
+### 📌 &nbsp;Repositories
+
 <p align="center">
-  <a href="https://github.com/karimadel99/Job-Connect">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=karimadel99&repo=Job-Connect&hide_border=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="Job Connect" />
-  </a>
   <a href="https://github.com/karimadel99/claude-review-crew">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=karimadel99&repo=claude-review-crew&hide_border=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="claude-review-crew" />
+  </a>
+  <a href="https://github.com/karimadel99/Portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=karimadel99&repo=Portfolio&hide_border=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="Portfolio" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/karimadel99/Job-Connect">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=karimadel99&repo=Job-Connect&hide_border=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="Job-Connect" />
+  </a>
+  <a href="https://github.com/karimadel99/E-Market">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=karimadel99&repo=E-Market&hide_border=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="E-Market" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/karimadel99/TheMealSite">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=karimadel99&repo=TheMealSite&hide_border=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="TheMealSite" />
+  </a>
+  <a href="https://github.com/karimadel99/Cloudy-App">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=karimadel99&repo=Cloudy-App&hide_border=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="Cloudy-App" />
   </a>
 </p>
 
